@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
 const entry: string =
-  "By end-2027, at least one Bitcoin payment will be signed agent-to-agent with no human in the loop, and the first fight over it will be about tax, not trust.";
+  "By end-2027 Bitcoin will touch $150k at least once, one AI agent will pay another in sats with no human in the loop, and the funniest line item will be a 40% tip nobody authorized.";
 
 const outputPath: string = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 
