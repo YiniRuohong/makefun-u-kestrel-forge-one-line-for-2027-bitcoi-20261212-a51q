@@ -1,0 +1,2 @@
+export const sentence: string =
+  "By end-2027 Bitcoin will touch $150k at least once, one AI agent will pay another in sats with no human in the loop, and the funniest line item will be a 40% tip nobody authorized.";
